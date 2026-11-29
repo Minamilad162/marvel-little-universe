@@ -4,3 +4,6 @@ Run `npm install` and `npm run dev` for a local preview (local browser storage o
 
 ## Cloudflare Workers deployment
 Build: `npm run build`; deploy: `npx wrangler deploy`; root: repository root. Set runtime SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY (secret). GET /api/journal or /api/state should return JSON. No authentication: anyone with access to the public website can read and modify journal data.
+
+## V3 simplified edition
+Two visible sections only: My Dreams (home, all dreams and completion) and Goodbye, 23 (reflection). Existing JSON keys are retained for compatibility and hidden sections are not erased. No SQL migration required. Existing reflection answers retain their numeric keys; new prompts append keys 6–9.
