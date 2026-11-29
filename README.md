@@ -7,3 +7,6 @@ Build: `npm run build`; deploy: `npx wrangler deploy`; root: repository root. Se
 
 ## V3 simplified edition
 Two visible sections only: My Dreams (home, all dreams and completion) and Goodbye, 23 (reflection). Existing JSON keys are retained for compatibility and hidden sections are not erased. No SQL migration required. Existing reflection answers retain their numeric keys; new prompts append keys 6–9.
+
+## V4 editing and sync fix
+Editing is available even if the initial API request fails. Pending edits are stored locally, replayed against the latest database version, and retried automatically. The footer distinguishes local-only and cloud-saved changes; Retry sync triggers a fresh attempt. A local draft is not a cloud backup until the server confirms it. Existing hidden fields are preserved. No SQL changes needed.
